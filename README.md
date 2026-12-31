@@ -187,13 +187,33 @@ Hands-on practice with Linux administration, Bash, infrastructure automation, co
 
 ---
 
-# 📊 GitHub Stats
+# 📊 Live GitHub Dashboard
 
 <p align="center">
-  <img src="./assets/github-stats.svg" alt="GitHub Stats" width="700"/>
+  <img src="https://komarev.com/ghpvc/?username=akh112003&style=for-the-badge&color=8B5CF6" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/akh112003?style=for-the-badge&logo=github&color=2563EB" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/akh112003?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=F59E0B" alt="GitHub Stars"/>
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=akh112003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akh112003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=akh112003&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=akh112003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akh112003&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph"/>
 </p>
 
 ---
+
 
 # 📈 Contribution Graph
 
