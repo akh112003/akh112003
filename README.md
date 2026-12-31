@@ -3,7 +3,7 @@
 ### 💻 Computer Science Engineer | ⚙️ DevOps & Cloud Learner | 🐧 Linux Enthusiast | 🔐 Cybersecurity Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Linux+%7C+DevOps+%7C+Cloud+%7C+Automation;Learning+%7C+Building+%7C+Deploying;Turning+Knowledge+Into+Real+Projects+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Linux+%7C+DevOps+%7C+Cloud+%7C+Automation;Learning+%7C+Building+%7C+Deploying;Turning+Ideas+Into+Real+Projects+%F0%9F%9A%80" />
 </p>
 
 ---
