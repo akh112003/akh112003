@@ -197,7 +197,7 @@ Hands-on practice with Linux administration, Bash, infrastructure automation, co
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=akh112003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akh112003&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akh112003&layout=pie&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 <p align="center">
